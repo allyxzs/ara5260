@@ -1,0 +1,7 @@
+name: ara5260
+version: 1.0.0
+description: ARA 5260 Planner Sustainable Urban Gardens circular agent (Crystal core, trilingual, local-first)
+authors:
+  - Allyson
+crystal: '>= 1.10.0'
+license: MIT
